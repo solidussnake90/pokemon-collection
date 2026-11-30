@@ -149,7 +149,10 @@ header p{color:rgba(255,255,255,0.75);font-size:0.78rem;margin-top:3px;font-weig
 <body>
 <header>
   <h1>⚡ Pokémon TCG — La mia collezione</h1>
-  <p>Clicca un set · Spunta le carte che hai · Salvato automaticamente</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+    <p>Clicca un set · Spunta le carte che hai · Salvato automaticamente</p>
+    <button class="btn-export" onclick="esportaCollezione()" style="flex-shrink:0;">📤 Esporta</button>
+  </div>
   <div class="global-stats">
     <span class="stat-pill" id="stat-sets">Set: —</span>
     <span class="stat-pill" id="stat-cards">Carte: —</span>
@@ -175,7 +178,6 @@ header p{color:rgba(255,255,255,0.75);font-size:0.78rem;margin-top:3px;font-weig
       <option value="ME">Mega Evolution</option>
     </select>
     <div class="count-badge" id="countBadge">…</div>
-    <button class="btn-export" onclick="esportaCollezione()">📤 Esporta</button>
   </div>
   <div id="sets-app"><div class="loading"><span class="loading-spinner">⚡</span><br><br>Caricamento set…</div></div>
 </div>
